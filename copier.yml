@@ -1,3 +1,5 @@
+_subdirectory: template
+
 project_slug:
     type: str
     help: What is your project slug? This will be the src/ dir name.

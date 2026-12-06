@@ -28,8 +28,8 @@ brew install copier
 ## Usage
 
 ```sh
-copier gh:phette23/python-tpl
-# answer the prompt questions
+copier copy --trust gh:phette23/python-tpl project_name
+# answer the prompt question(s)
 ```
 
 ## License
