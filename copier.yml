@@ -14,3 +14,5 @@ _tasks:
     # only run this on initial copy and not on updating the template
     - command: "git init"
       when: "{{ _copier_operation == 'copy' }}"
+    - command: "mise trust"
+      when: "{{ _copier_operation == 'copy' }}"
