@@ -17,6 +17,7 @@ I haven't decided if these are worthwhile:
 
 - CI unit tests with GitHub Actions
 - Python version prompt. For now, it's hard-coded to ">=3.12" in pyproject.toml & "3.15" in mise.toml.
+- Do I use `requests` even to make it a default dependency?
 
 ## Setup
 
@@ -31,6 +32,8 @@ brew install copier
 copier copy --trust gh:phette23/python-tpl project_name
 # answer the prompt question(s)
 ```
+
+What you are `--trust`ing here are the [copier.yml](./copier.yml) `_tasks` scripts, which install the `uv` dependencies, initialize an empty git repo, and `mise trust` the project dir.
 
 ## License
 
