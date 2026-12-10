@@ -1,6 +1,6 @@
 # Phette23's Python Template
 
-I write many small CLI tools & perform the same handful of setup steps for every project. This template automates those.
+I write many small CLI tools & perform the same handful of setup steps for every project. This template automates those. See also: [Phette23's JS Template](https://github.com/phette23/js-tpl).
 
 A [Copier](https://copier.readthedocs.io/) template for Python projects. Includes:
 
